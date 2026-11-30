@@ -154,6 +154,10 @@
   .dl .cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
   .dl .ver { margin-top: 18px; font-size: 13px; color: rgb(255 255 255 / .55); }
   @media (max-width: 760px) { .dl { padding: 44px 20px; } }
+  /* App Store button: white on the dark hero and download box, blue (.primary) in the light phone section */
+  .btn.store { background: #fff; color: var(--navy); border-color: transparent; }
+  .btn.store:hover { filter: brightness(.96); }
+  .store-row { display: flex; justify-content: center; margin-top: 24px; }
 
   /* faq */
   .faq { max-width: 780px; margin: 0 auto; display: grid; gap: 10px; }
@@ -238,6 +242,7 @@
       <p class="lead">فواتير، محاسبة، رواتب وحضور بالعربي. للشركات والفري لانسر وصنّاع المحتوى. يشتغل حتى بدون إنترنت، وكل شي يتزامن ويه التلفون والسيرفر خلال ثواني.</p>
       <div class="cta">
         <a class="btn primary" href="#start">اطلب البرنامج</a>
+        <a class="btn store" href="https://apps.apple.com/iq/app/id6838283093" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 2.8h8a1.6 1.6 0 011.6 1.6v15.2a1.6 1.6 0 01-1.6 1.6H8a1.6 1.6 0 01-1.6-1.6V4.4A1.6 1.6 0 018 2.8zM12 7v7m-3-3l3 3 3-3M10.5 18.2h3"/></svg>نزّله من App Store</a>
         <a class="btn ghost" href="#features">شوف الميزات</a>
       </div>
     </div>
@@ -338,6 +343,7 @@
         <span class="kicker">تطبيق الآيفون</span>
         <h2>شركتك كلها بجيبك</h2>
         <p>تطبيق Grdlabs يتحدّث ويه برنامج الحاسبة: المدير يتابع ويصدر الفواتير، الموظف يسجّل حضوره، والفري لانسر يشتغل من وين ما كان. التطبيق مجاني للكل، وما بيه أي شراء.</p>
+        <div class="store-row"><a class="btn primary" href="https://apps.apple.com/iq/app/id6838283093" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 2.8h8a1.6 1.6 0 011.6 1.6v15.2a1.6 1.6 0 01-1.6 1.6H8a1.6 1.6 0 01-1.6-1.6V4.4A1.6 1.6 0 018 2.8zM12 7v7m-3-3l3 3 3-3M10.5 18.2h3"/></svg>نزّله من App Store</a></div>
       </div>
       <div class="phones">
         <div class="ph reveal"><div class="frame"><div class="scr"><img src="img/phone/owner-home.jpg" alt="شاشة المدير بالتطبيق" loading="lazy" width="415" height="900"></div></div><h3>المدير</h3><p>المبيعات والسيولة، وموافقة السلف، وإصدار أي فاتورة PDF.</p></div>
@@ -386,8 +392,9 @@
         <p>راسلنا ونوصلك البرنامج لماك أو ويندوز، تختار نوع حسابك وتبدي.</p>
         <div class="cta">
           <a class="btn wa-btn" href="https://wa.me/9647865259676?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Grdlabs%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>راسلنا على واتساب</a>
+          <a class="btn store" href="https://apps.apple.com/iq/app/id6838283093" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 2.8h8a1.6 1.6 0 011.6 1.6v15.2a1.6 1.6 0 01-1.6 1.6H8a1.6 1.6 0 01-1.6-1.6V4.4A1.6 1.6 0 018 2.8zM12 7v7m-3-3l3 3 3-3M10.5 18.2h3"/></svg>نزّل تطبيق الآيفون</a>
         </div>
-        <div class="ver">ماك وويندوز · التحديثات توصلك من داخل البرنامج · تطبيق الآيفون قريباً على App Store</div>
+        <div class="ver">ماك وويندوز · التحديثات توصلك من داخل البرنامج · تطبيق الآيفون مجاني على App Store</div>
         <p style="margin:24px auto 0">لأي سؤال: واتساب <a href="https://wa.me/9647865259676?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20Grdlabs" target="_blank" rel="noopener" style="color:#fff;font-weight:600" dir="ltr">+964 786 525 9676</a> أو <a href="mailto:info@grdlabs.site" style="color:#fff;font-weight:600">info@grdlabs.site</a></p>
       </div>
     </div>
@@ -400,7 +407,7 @@
         <details><summary>وين تنحفظ بياناتي؟</summary><p>على حاسبتك، ونسخة كاملة منها على سيرفر Grdlabs تتحدّث خلال ثواني من كل تغيير. وفوكها نسخة احتياطية تلقائية كل يوم على حاسبتك.</p></details>
         <details><summary>هل يحتاج إنترنت؟</summary><p>البرنامج يشتغل حتى بدون إنترنت، واللي تسجّله ينحفظ بحاسبتك ويرتفع للسيرفر والتلفون أول ما يرجع النت. ويه الإنترنت الحاسبة والتلفون يتزامنون خلال ثواني.</p></details>
         <details><summary>أگدر أفتح شركتي من حاسبة ثانية؟</summary><p>إي. من «الفريق» شغّل الدخول من حاسبة ثانية، وبالحاسبة الثانية اختار «عندي شركة» واكتب مفتاح الشركة.</p></details>
-        <details><summary>شلون أفتح حساب الفري لانسر بالتلفون؟</summary><p>بتطبيق Grdlabs اكتب اليوزر أو الإيميل وكلمة المرور. الفواتير والمشاريع تطلع نفس اللي بالحاسبة وتتحدّث كل دقيقة.</p></details>
+        <details><summary>شلون أفتح حساب الفري لانسر بالتلفون؟</summary><p>نزّل تطبيق Grdlabs من <a href="https://apps.apple.com/iq/app/id6838283093" target="_blank" rel="noopener" style="color:var(--blue);font-weight:600">App Store</a>، وبيه اكتب اليوزر أو الإيميل وكلمة المرور. الفواتير والمشاريع تطلع نفس اللي بالحاسبة وتتحدّث كل دقيقة.</p></details>
         <details><summary>شلون يسجّل الموظف حضوره؟</summary><p>بتطبيق الآيفون يقرّب التلفون من ستيكر NFC بمدخل الشركة، والتطبيق يتأكد بـ Face ID ومن موقعه.</p></details>
         <details><summary>عندي أكثر من شركة، أحتاج أكثر من برنامج؟</summary><p>لا. كل شركة بملفها المستقل على نفس الحاسبة، وتنتقل بينهن بكلمة المرور.</p></details>
         <details><summary>شلون توصلني التحديثات؟</summary><p>من داخل البرنامج. من يطلع إصدار جديد يوصلك تنبيه وتحدّث بضغطة.</p></details>
